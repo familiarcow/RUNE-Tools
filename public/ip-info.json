@@ -379,6 +379,10 @@
     "isp": "The Constant Company",
     "countryCode": "SG"
   },
+  "45.154.33.12": {
+    "isp": "Danny Nieuwenhuis trading as DedicatedNodes",
+    "countryCode": "NL"
+  },
   "45.156.243.146": {
     "isp": "TIMEWARP IT Consulting GmbH",
     "countryCode": "AT"
@@ -634,6 +638,10 @@
   "95.214.55.157": {
     "isp": "MEVSPACE sp. z o.o.",
     "countryCode": "PL"
+  },
+  "95.216.87.122": {
+    "isp": "Hetzner Online GmbH",
+    "countryCode": "FI"
   },
   "104.156.232.224": {
     "isp": "The Constant Company",
