@@ -1199,6 +1199,10 @@
     "isp": "The Constant Company, LLC",
     "countryCode": "JP"
   },
+  "206.189.112.48": {
+    "isp": "DigitalOcean, LLC",
+    "countryCode": "GB"
+  },
   "207.121.63.204": {
     "isp": "Level 3 Communications, Inc.",
     "countryCode": "US"
